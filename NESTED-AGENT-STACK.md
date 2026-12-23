@@ -1,0 +1,3 @@
+﻿# Nested agent stacks
+Each outer harness has its own agent DAG. In the main launcher check out an outer stage. Open the nested workspace and choose that input plus an inner manifest. Each agent declares allowed record IDs, allowed outer parent harnesses, local dependencies, and byte budget. Export a ready agent input, use your harness or local model adapter, import/review the agent result. After all agents are approved assemble the designated exports; import that result into the outer stack for separate approval. Example manifests are included. Edit record_ids to actual IDs from the outer input. No arbitrary remote execution or direct database grants. Private preview; do not distribute publicly.
+

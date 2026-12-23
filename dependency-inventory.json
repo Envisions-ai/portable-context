@@ -1,0 +1,39 @@
+[
+  {
+    "filename": "cffi-2.1.1-cp314-cp314-win_amd64.whl",
+    "sha256": "3222ba5d678f80a030e6afbcc33dc1ae5cb45facabb61cee2c7016b8432fde48",
+    "declared_terms": [
+      "License-Expression: MIT-0",
+      "License-File: LICENSE"
+    ],
+    "notice_files": [
+      "cffi-2.1.1-cp314-cp314-win_amd64--LICENSE"
+    ]
+  },
+  {
+    "filename": "cryptography-51.0.1-cp311-abi3-win_amd64.whl",
+    "sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+    "declared_terms": [
+      "License-File: LICENSE",
+      "License-File: LICENSE.APACHE",
+      "License-File: LICENSE.BSD",
+      "License-Expression: Apache-2.0 OR BSD-3-Clause"
+    ],
+    "notice_files": [
+      "cryptography-51.0.1-cp311-abi3-win_amd64--LICENSE",
+      "cryptography-51.0.1-cp311-abi3-win_amd64--LICENSE.APACHE",
+      "cryptography-51.0.1-cp311-abi3-win_amd64--LICENSE.BSD"
+    ]
+  },
+  {
+    "filename": "pycparser-3.12-py3-none-any.whl",
+    "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+    "declared_terms": [
+      "License-Expression: BSD-3-Clause",
+      "License-File: LICENSE"
+    ],
+    "notice_files": [
+      "pycparser-3.12-py3-none-any--LICENSE"
+    ]
+  }
+]

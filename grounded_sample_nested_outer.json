@@ -1,0 +1,28 @@
+{
+  "project": "fixture",
+  "objective": "Review inventory facts",
+  "stages": [
+    {
+      "id": "research",
+      "agents": [
+        "facts"
+      ],
+      "depends_on": [],
+      "audience": "research",
+      "budget": 12000,
+      "grounded": true
+    },
+    {
+      "id": "delivery",
+      "agents": [
+        "facts"
+      ],
+      "depends_on": [
+        "research"
+      ],
+      "audience": "delivery",
+      "budget": 12000,
+      "grounded": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+﻿{
+  "project": "fixture",
+  "objective": "inventory units",
+  "stages": [
+    {
+      "id": "discover",
+      "agents": [
+        "reader",
+        "checker"
+      ],
+      "depends_on": [],
+      "audience": "research",
+      "budget": 10000
+    },
+    {
+      "id": "compute",
+      "agents": [
+        "adder",
+        "validator"
+      ],
+      "depends_on": [
+        "discover"
+      ],
+      "audience": "compute",
+      "budget": 10000
+    },
+    {
+      "id": "review",
+      "agents": [
+        "auditor",
+        "formatter"
+      ],
+      "depends_on": [
+        "discover",
+        "compute"
+      ],
+      "audience": "review",
+      "budget": 10000
+    }
+  ]
+}

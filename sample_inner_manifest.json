@@ -1,0 +1,23 @@
+{
+  "agents": [
+    {
+      "id": "reader",
+      "depends_on": [],
+      "record_ids": [],
+      "parent_harnesses": [],
+      "budget": 12000
+    },
+    {
+      "id": "reviewer",
+      "depends_on": [
+        "reader"
+      ],
+      "record_ids": [],
+      "parent_harnesses": [],
+      "budget": 12000
+    }
+  ],
+  "exports": {
+    "facts": "reviewer"
+  }
+}
