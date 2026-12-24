@@ -8,3 +8,6 @@ Option B: to install from the repository source, first obtain the pinned Windows
 This is the only optional network step; it downloads dependencies, not project data. For offline installation, prepare the wheelhouse on a compatible connected machine and transfer only the pinned wheels. Install.cmd uses only this local directory and checks all pinned hashes. The source folder and the wheelhouse must be from the same release.
 
 Use Open.cmd to launch the UI. Keep local context databases, workspaces, grant files, identities and exports outside source control; never add them to the repository. Before updating, back up the application workspace and context database, then install to a fresh folder. You can restore the old folder to roll back. No automatic updates or migration guarantees.
+
+## Agent-only bridge
+If you only need scoped context tools (no UI or encrypted exchange), the bridge and its two tools use Python's standard library. Follow HARNESS-INTEGRATION.md, then run `python test_portable_context_bridge.py`. No wheel download or network listener is needed for this path. Full app installation remains as above.

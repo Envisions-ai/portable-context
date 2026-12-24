@@ -1,5 +1,5 @@
 # Portable Context
-**Developer preview 0.1.0 — Envisions**
+**Developer preview 0.1.1 — Envisions**
 
 **Move the work, not the conversation.**
 
@@ -13,6 +13,10 @@ Portable Context is an independent local-first workspace for storing, selecting 
 - Optional local semantic retrieval using an explicitly supplied compatible embedding model and runner.
 - Optional password-encrypted exports and authenticated encrypted file transfers. The active database and ordinary JSON exports are NOT encrypted by the application.
 - File-based model adapter interface; run your own compatible harness. No model files included.
+
+## Connect your own harness
+
+Use the dependency-free agent bridge with a shell-capable harness or a compatible MCP stdio host. Give your coding agent this repository and ask it to follow [AGENTS.md](AGENTS.md) and [HARNESS-INTEGRATION.md](HARNESS-INTEGRATION.md). One local owner grant, machine-readable tool discovery, scoped checkout and contribution proposals; no additional model, account, or network listener. Five isolated integration tests passed on Windows with Python 3.14 (CLI and legacy MCP JSON-RPC, grant scope, revocation, owner review and budget). Actual third-party host compatibility is not certified. Existing protected and nested handoffs retain their approval gates.
 
 ## Get started
 Windows x64, Python 3.14 (python.org installer). Source checkout: supply the exact pinned wheelhouse described in INSTALL.md; run Install.cmd and then Open.cmd. The source checkout requires the pinned public dependencies listed in INSTALL.md; an offline installer can be prepared with those same wheels. No admin rights or subscription required. No service starts automatically.

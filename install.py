@@ -14,6 +14,7 @@ def main():
  subprocess.run([str(py),'-B','test_nested.py','--structural-only'],check=True,cwd=ROOT)
  subprocess.run([str(py),'-B','test_grounded.py'],check=True,cwd=ROOT)
  subprocess.run([str(py),'-B','test_protected.py'],check=True,cwd=ROOT)
+ subprocess.run([str(py),'-B','test_portable_context_bridge.py'],check=True,cwd=ROOT)
  print('Installed and verified locally. Run Open.cmd. No external services started.')
 if __name__=='__main__':main()
 
